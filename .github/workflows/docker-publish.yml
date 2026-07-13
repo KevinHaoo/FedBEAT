@@ -33,7 +33,7 @@ jobs:
 
       # https://github.com/docker/build-push-action
       - name: Build Docker image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: .env/Dockerfile
@@ -68,7 +68,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Push image to ghcr.io
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: .env/Dockerfile
@@ -102,7 +102,7 @@ jobs:
   #         password: ${{ secrets.ALIYUN_TOKEN }}
 
   #     - name: Push image to aliyun
-  #       uses: docker/build-push-action@v6
+  #       uses: docker/build-push-action@v7
   #       with:
   #         context: .
   #         file: .env/Dockerfile
